@@ -24,6 +24,10 @@
   <a href="https://autoposter.ai/mcp">MCP server</a>
 </p>
 
+<p align="center">
+  <a href="https://hol.org/registry/plugins/autoposterai%2Fauto-poster-ai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dautoposterai%252Fauto-poster-ai%26metric%3Drelease" alt="HOL Guard verified" /></a>
+</p>
+
 [Auto Poster AI](https://autoposter.ai) is a social media scheduler. This repo connects it to your AI agent in one install:
 
 - **Hosted MCP server** at `https://agent.autoposter.ai/mcp`. 16 tools for posts, media, accounts and analytics. Sign in with OAuth, no local install, no CLI.
