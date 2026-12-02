@@ -93,6 +93,10 @@ Gemini CLI opens a browser to sign in on first use. Run `/mcp auth autoposter` t
 
 [Guide](https://autoposter.ai/agents/grok). Add this repo as a marketplace source in Grok Build. It carries `.grok-plugin/plugin.json` and `.grok-plugin/marketplace.json`, and bundles the MCP server.
 
+### OpenClaw
+
+[Guide](https://autoposter.ai/agents/openclaw). The single [Auto Poster AI skill](openclaw/auto-poster-ai/SKILL.md) covers connecting the MCP server, scheduling, the post queue and analytics.
+
 ### Any agent that supports Agent Skills
 
 ```bash
