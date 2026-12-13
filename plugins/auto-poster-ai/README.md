@@ -7,7 +7,7 @@ This folder is the Claude plugin build of [autoposterai/agent-skills](https://gi
 ## Setup
 
 1. Create an [Auto Poster AI account](https://app.autoposter.ai/signup) and connect at least one social account.
-2. Add the **Auto Poster AI** connector from the Claude directory (https://claude.ai/directory/autoposter), or add the remote MCP server `https://agent.autoposter.ai/mcp` yourself. You sign in with OAuth. Nothing is installed or run on your machine.
+2. Add the **Auto Poster AI** connector from the Claude directory (https://claude.ai/directory/autoposter). You sign in with OAuth. Nothing is installed or run on your machine.
 3. Install this plugin. The skills use the connector's tools.
 
 This plugin does not include or start the server itself.
@@ -60,7 +60,7 @@ Publishing directly needs an API key or sign-in with publish permission. Without
 
 ## Links
 
-[Website](https://autoposter.ai) · [MCP server docs](https://agent.autoposter.ai/docs) · [Privacy policy](https://autoposter.ai/privacy) · [Support](https://autoposter.ai/contact)
+[Website](https://autoposter.ai) · [API docs](https://agent.autoposter.ai/docs) · [Privacy policy](https://autoposter.ai/privacy) · [Support](https://autoposter.ai/contact)
 
 ## License
 

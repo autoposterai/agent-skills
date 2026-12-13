@@ -5,7 +5,7 @@ description: Draft, schedule or publish social media posts through Auto Poster A
 
 # Schedule social posts with Auto Poster AI
 
-Uses the Auto Poster AI MCP tools (`autoposter_*`). If they are missing, tell the user to connect the Auto Poster AI MCP server (see the repo README) and stop.
+Uses the Auto Poster AI MCP tools (`autoposter_*`). If they are missing, tell the user to add the Auto Poster AI connector from the Claude directory and stop.
 
 ## Workflow
 
