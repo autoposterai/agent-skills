@@ -1,8 +1,8 @@
 {
   "name": "auto-poster-ai",
   "displayName": "Auto Poster AI",
-  "version": "1.2.0",
-  "description": "Draft, schedule, publish and analyze social media posts from your AI agent with Auto Poster AI. Works with Instagram, TikTok, LinkedIn, X, Facebook, Threads, YouTube, Pinterest, Bluesky, Mastodon, Telegram, Discord, WordPress and Google Business Profile. Bundles the hosted Auto Poster AI MCP server and seven workflow skills: scheduling, content repurposing, release announcements, analytics reports, post queue management, media uploads and platform-rule checks.",
+  "version": "1.2.1",
+  "description": "Draft, schedule, publish and analyze social media posts from your AI agent with Auto Poster AI. Works with Instagram, TikTok, LinkedIn, X, Facebook, Threads, YouTube, Pinterest, Bluesky, Mastodon, Telegram, Discord, WordPress and Google Business Profile. Seven workflow skills for the Auto Poster AI connector (add it from the Claude directory): scheduling, content repurposing, release announcements, analytics reports, post queue management, media uploads and platform-rule checks.",
   "author": {
     "name": "Auto Poster AI",
     "url": "https://autoposter.ai"

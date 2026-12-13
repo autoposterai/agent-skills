@@ -2,16 +2,19 @@
 
 Draft, schedule, publish and analyze social media posts from Claude with [Auto Poster AI](https://autoposter.ai). Works with Instagram, TikTok, LinkedIn, X, Facebook, Threads, YouTube, Pinterest, Bluesky, Mastodon, Telegram, Discord, WordPress and Google Business Profile.
 
-This folder is the Claude plugin build of [autoposterai/agent-skills](https://github.com/autoposterai/agent-skills). It bundles:
+This folder is the Claude plugin build of [autoposterai/agent-skills](https://github.com/autoposterai/agent-skills). It contains **seven skills** (Markdown instructions in `skills/`) that teach Claude the posting workflows and tell it to ask before publishing, editing or deleting.
 
-- **The hosted Auto Poster AI MCP server** at `https://agent.autoposter.ai/mcp` (see `.mcp.json`). You sign in with OAuth. Nothing is installed or run on your machine.
-- **Seven skills** (Markdown instructions in `skills/`) that teach Claude the workflows and tell it to ask before publishing, editing or deleting.
+## Setup
 
-You need an [Auto Poster AI account](https://app.autoposter.ai/signup) with at least one connected social account.
+1. Create an [Auto Poster AI account](https://app.autoposter.ai/signup) and connect at least one social account.
+2. Add the **Auto Poster AI** connector from the Claude directory (https://claude.ai/directory/autoposter), or add the remote MCP server `https://agent.autoposter.ai/mcp` yourself. You sign in with OAuth. Nothing is installed or run on your machine.
+3. Install this plugin. The skills use the connector's tools.
 
-## What the MCP server's tools can do
+This plugin does not include or start the server itself.
 
-The bundled server has 16 tools. Some only read, some create drafts, and some **publish to your real social media accounts or delete posts**.
+## What the connector's tools can do
+
+The Auto Poster AI connector has 16 tools. Some only read, some create drafts, and some **publish to your real social media accounts or delete posts**.
 
 **Read only**
 - `autoposter_list_accounts`: list your connected social accounts.
@@ -49,11 +52,11 @@ Publishing directly needs an API key or sign-in with publish permission. Without
 
 ## Network and permissions
 
-- **One service endpoint:** `https://agent.autoposter.ai/mcp`, the hosted Auto Poster AI MCP server.
-- **Credentials:** OAuth sign-in when Claude prompts you. The plugin stores no credentials.
+- **No network access of its own:** the plugin has no MCP server, hooks or scripts. The skills call the Auto Poster AI connector's tools, which you add and sign in to separately.
+- **Credentials:** none. The plugin stores no credentials.
 - **No code execution:** no hooks, scripts, commands or agents. This folder contains only Markdown, JSON and one PNG image.
 - **Local access:** the `announce-release` skill asks Claude to run read-only `git describe` and `git log` in your current repository. No other skill touches your files.
-- **Scope:** the server reads and changes only the Auto Poster AI workspace you sign in to.
+- **Scope:** the connector reads and changes only the Auto Poster AI workspace you sign in to.
 
 ## Links
 
