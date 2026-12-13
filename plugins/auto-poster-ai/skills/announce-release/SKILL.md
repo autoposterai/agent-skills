@@ -9,7 +9,7 @@ Uses the Auto Poster AI MCP tools (`autoposter_*`) plus the local repository.
 
 ## Workflow
 
-1. **Find the changes.** Use the tag or range the user gave. Otherwise run `git describe --tags --abbrev=0` and read `git log <last-tag>..HEAD --oneline`. Also read `CHANGELOG.md` or the release notes if they exist.
+1. **Find the changes.** Use the tag or range the user gave. Otherwise look at the commits since the latest release tag in the user's repository. Also read the changelog or release notes if they exist.
 2. **Filter for users.** Keep changes a user would notice: new features, big fixes, speed gains. Drop refactors, dependency bumps, CI and test commits. If nothing is user-facing, say so and stop.
 3. **Lead with the best change.** Pick one headline. Mention at most two more.
 4. **Write the posts.** Plain language, what it does for the user, not how it is built. Include the version and the release or docs link if the user gave one. Do not invent a link.
