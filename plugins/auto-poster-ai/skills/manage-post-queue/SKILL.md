@@ -11,8 +11,8 @@ Uses `autoposter_list_posts`, `autoposter_get_post`, `autoposter_get_post_status
 
 - **What is coming up:** `autoposter_list_posts` with `state: "scheduled"`, or `drafts`, `queued`, `pending_approval`, `posted`, `failed`. Use `search` for a caption keyword. Show a short table: ID, platform, text start, time, state.
 - **Did it publish:** `autoposter_get_post_status`. When posted it returns live links. Give the user the link.
-- **Edit or reschedule:** `autoposter_update_post` with only the fields that change (`content`, `scheduledAt` + `timezone`, `mediaIds`, `firstComment`, `threadComments`, `title`, `visibility`). Previous values are overwritten and cannot be undone, so show the old and new text and confirm first. Posts already published or in processing cannot be edited. If the API key cannot publish directly, an edited scheduled post goes back to `pending_approval`.
-- **Publish a draft now:** show the exact text and accounts, get a yes, then `autoposter_publish_draft`. Needs a key with direct publish permission; if it is refused, tell the user an approver must approve it.
+- **Edit or reschedule:** `autoposter_update_post` with only the fields that change (`content`, `scheduledAt` + `timezone`, `mediaIds`, `firstComment`, `threadComments`, `title`, `visibility`). Previous values are overwritten and cannot be undone, so show the old and new text and confirm first. Posts already published or in processing cannot be edited. If the account cannot publish directly, an edited scheduled post goes back to `pending_approval`.
+- **Publish a draft now:** show the exact text and accounts, get a yes, then `autoposter_publish_draft`. Needs an account with direct publish permission; if it is refused, tell the user an approver must approve it.
 - **Cancel or delete:** `autoposter_delete_post`. Name the post and ask for confirmation first, one post at a time. Never bulk delete from a vague request like "clear the queue".
 
 ## Failed posts

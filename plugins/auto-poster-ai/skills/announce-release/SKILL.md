@@ -1,6 +1,6 @@
 ---
 name: announce-release
-description: Turn git commits, a changelog or release notes into launch announcement posts and schedule them with Auto Poster AI. Use when the user ships a release, feature or fix and wants to announce it on social media, from a coding agent or terminal.
+description: Turn git commits, a changelog or release notes into launch announcement posts and schedule them with Auto Poster AI. Use when the user ships a release, feature or fix and wants to announce it on social media.
 ---
 
 # Announce a release on social media
