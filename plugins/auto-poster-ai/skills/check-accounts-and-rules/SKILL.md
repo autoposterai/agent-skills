@@ -10,7 +10,7 @@ Uses `autoposter_list_accounts`, `get_profile` and `autoposter_get_rules`.
 ## Tasks
 
 - **Which accounts are connected:** `autoposter_list_accounts`. Show platform, account name and ID in a short table. The IDs are what the posting tools need.
-- **Who am I signed in as:** `get_profile`. Returns the profile for the current credentials. Use it to confirm the right user and workspace before posting.
+- **Who am I signed in as:** `get_profile`. Returns the profile of the signed-in account. Use it to confirm the right user and workspace before posting.
 - **Will this fit:** `autoposter_get_rules`. Gives character limits, media format requirements and guidelines per platform. Compare the user's text against the limit and report the count and the limit. Offer a shortened version if it is over.
 - **Which platform can do X:** answer from the rules output (video length, image count, formats), not from memory.
 

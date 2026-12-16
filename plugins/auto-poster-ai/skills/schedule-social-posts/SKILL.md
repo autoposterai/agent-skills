@@ -43,6 +43,6 @@ Uses the Auto Poster AI MCP tools (`autoposter_*`). If they are missing, tell th
 ## Rules
 
 - Draft is the safe default. Publishing or scheduling needs the user's clear go-ahead for that exact text.
-- If the API key cannot publish directly, the post lands in `pending_approval` and approvers are notified. Tell the user that, do not retry.
+- If the account cannot publish directly, the post lands in `pending_approval` and approvers are notified. Tell the user that, do not retry.
 - Never invent links, stats or claims in the post text.
 - Do not post the same text verbatim to every platform when limits or norms differ.

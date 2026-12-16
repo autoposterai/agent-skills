@@ -4,11 +4,9 @@ Draft, schedule, publish and analyze social media posts from Claude with Auto Po
 
 This folder is the Claude plugin build of autoposterai/agent-skills. It contains the **Auto Poster AI connector** (the hosted Auto Poster AI server, the same one listed in the Claude directory) and **seven skills** (Markdown instructions in `skills/`) that teach Claude the posting workflows and tell it to ask before publishing, editing or deleting.
 
-## Setup
+## How it works
 
-1. Create an Auto Poster AI account and connect at least one social account.
-2. Add this plugin, then connect the **Auto Poster AI** connector listed on the plugin's page. You sign in with OAuth. Nothing runs on your machine.
-3. If you already added the Auto Poster AI connector from the Claude directory, it is the same connector, so you see one set of tools.
+After you add this plugin, Claude shows the **Auto Poster AI** connector on the plugin's page. Connect it and sign in to your Auto Poster AI account with OAuth. Nothing runs on your machine. If you already added the Auto Poster AI connector from the Claude directory, it is the same connector, so you see one set of tools.
 
 ## What the connector's tools can do
 
@@ -34,7 +32,7 @@ The Auto Poster AI connector has 16 tools. Some only read, some create drafts, a
 **Delete**
 - `autoposter_delete_post`: deletes or cancels a draft, scheduled or pending post. This cannot be undone.
 
-Publishing directly needs an API key or sign-in with publish permission. Without it, scheduled and published posts go to `pending_approval` and a person approves them in Auto Poster AI. The skills draft by default and show you the post before they publish, edit or delete anything.
+Publishing directly needs an account with publish permission. Without it, scheduled and published posts go to `pending_approval` and a person approves them in Auto Poster AI. The skills draft by default and show you the post before they publish, edit or delete anything.
 
 ## Skills
 
@@ -51,9 +49,9 @@ Publishing directly needs an API key or sign-in with publish permission. Without
 ## Network and permissions
 
 - **One service:** the hosted Auto Poster AI connector. No hooks, scripts, commands or agents.
-- **Credentials:** none. The plugin stores no credentials.
+- **Sign-in:** OAuth through the connector. The plugin itself stores nothing.
 - **No code execution:** no hooks, scripts, commands or agents. This folder contains only Markdown, one manifest and one PNG image.
-- **Local access:** the `announce-release` skill asks Claude to read the recent commit history of your current repository. No other skill touches your files.
+- **Local access:** the `announce-release` skill asks Claude to read the recent history of the project you are working in. No other skill touches your files.
 - **Scope:** the connector reads and changes only the Auto Poster AI workspace you sign in to.
 
 ## License
