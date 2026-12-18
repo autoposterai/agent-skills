@@ -1,7 +1,7 @@
 {
   "name": "auto-poster-ai",
   "displayName": "Auto Poster AI",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Draft, schedule, publish and analyze social media posts from your AI agent with Auto Poster AI. Works with Instagram, TikTok, LinkedIn, X, Facebook, Threads, YouTube, Pinterest, Bluesky, Mastodon, Telegram, Discord, WordPress and Google Business Profile. Includes the Auto Poster AI connector and seven workflow skills: scheduling, content repurposing, release announcements, analytics reports, post queue management, media uploads and platform-rule checks.",
   "author": {
     "name": "Auto Poster AI"
